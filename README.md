@@ -25,10 +25,10 @@ A 5-zone lab on Proxmox behind pfSense, with WireGuard for remote access. Active
 
 **Tech:** Proxmox VE, pfSense, Active Directory, Splunk, Sysmon, Docker, WireGuard
 
-#### [Ansible: Splunk Forwarder Automation](https://github.com/antonvikstrom/ansible-splunk-forwarder)
-Ansible playbooks that take a Linux machine from a clean snapshot to sending logs to Splunk, with secrets in Ansible Vault and ansible-lint in CI. A second run changes nothing.
+#### [Ansible: Home Lab Automation](https://github.com/antonvikstrom/homelab-ansible)
+Ansible playbooks and roles that take a Linux machine from a clean snapshot to sending logs to Splunk and Elastic, with secrets in Ansible Vault and ansible-lint in CI. A second run changes nothing.
 
-**Tech:** Ansible, Ansible Vault, Splunk Universal Forwarder, GitHub Actions, Linux
+**Tech:** Ansible, Ansible Vault, Splunk Universal Forwarder, Elastic Agent, Fleet, GitHub Actions, Linux
 
 #### [Live Linux Malware Analysis & SIEM Telemetry Engineering](https://github.com/antonvikstrom/dfir-malware-analysis-lab)
 Detonated a small Linux ELF stager in an isolated REMnux clean room, pulled out its C2 address with strace and Cutter, and wrote a YARA rule for it. Also fixed a pfSense syslog problem that was silently dropping logs before they reached Splunk.
