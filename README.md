@@ -10,6 +10,12 @@ Below is the layout of my home lab, built on Proxmox to safely run attacks, stud
 
 ## Featured Projects
 
+### [Elastic Observability & Detection Lab](https://github.com/antonvikstrom/elastic-detection-lab)
+
+Elastic Stack with Fleet in Docker, TLS throughout, and a Linux client onboarded by an Ansible role. I tested Elastic's prebuilt Linux rules against techniques from a real 2026 campaign and found that most assume Elastic Defend, so I wrote my own Sigma rules for the gaps and verified each one with a harmless emulation.
+
+**Tech:** Elasticsearch, Kibana, Fleet, Elastic Agent, Auditd, Sigma, Lucene, Ansible, Docker, MITRE ATT&CK
+
 #### [Detection-as-Code Pipeline with CI-Tested Sigma, YARA & SPL Rules](https://github.com/antonvikstrom/detection-as-code)
 Detections from my other projects in one version-controlled repo. GitHub Actions checks every rule and runs it against test data, so a rule has to fire on what it should and stay quiet on what it shouldn't. Includes a live abuse.ch watchlist and a behavioral DNS exfiltration rule.
 
