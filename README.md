@@ -16,32 +16,32 @@ Elastic Stack with Fleet in Docker, TLS throughout, and a Linux client onboarded
 
 **Tech:** Elasticsearch, Kibana, Fleet, Elastic Agent, Auditd, Sigma, Lucene, Ansible, Docker, MITRE ATT&CK
 
-#### [Detection-as-Code Pipeline with CI-Tested Sigma, YARA & SPL Rules](https://github.com/antonvikstrom/detection-as-code)
+### [Detection-as-Code Pipeline with CI-Tested Sigma, YARA & SPL Rules](https://github.com/antonvikstrom/detection-as-code)
 Detections from my other projects in one version-controlled repo. GitHub Actions checks every rule and runs it against test data, so a rule has to fire on what it should and stay quiet on what it shouldn't. Includes a live abuse.ch watchlist and a behavioral DNS exfiltration rule.
 
 **Tech:** Sigma, pySigma, YARA, Splunk SPL, Python, GitHub Actions, MITRE ATT&CK
 
-#### [AI-Assisted SOAR Engine with Human Approval](https://github.com/antonvikstrom/soar-automation-pipeline)
+### [AI-Assisted SOAR Engine with Human Approval](https://github.com/antonvikstrom/soar-automation-pipeline)
 Splunk alerts go to n8n, where a sandboxed Python step filters out benign events before Claude triages the rest. High-severity alerts wait for approval in Discord, and only then does the pipeline block the IP in pfSense. Every decision is written back to Splunk as an audit trail.
 
 **Tech:** Splunk (SPL, HEC), n8n, Docker, Python, Claude API, Discord API, pfSense REST API
 
-#### [Building a Secure Home Cyber Lab (pfSense, Active Directory & Splunk)](https://github.com/antonvikstrom/building-secure-home-lab)
+### [Building a Secure Home Cyber Lab (pfSense, Active Directory & Splunk)](https://github.com/antonvikstrom/building-secure-home-lab)
 A 5-zone lab on Proxmox behind pfSense, with WireGuard for remote access. Active Directory, vulnerable endpoints and an isolated REMnux clean room, with Sysmon and Splunk collecting the telemetry.
 
 **Tech:** Proxmox VE, pfSense, Active Directory, Splunk, Sysmon, Docker, WireGuard
 
-#### [Ansible: Home Lab Automation](https://github.com/antonvikstrom/homelab-ansible)
+### [Ansible: Home Lab Automation](https://github.com/antonvikstrom/homelab-ansible)
 Ansible playbooks and roles that take a Linux machine from a clean snapshot to sending logs to Splunk and Elastic, with secrets in Ansible Vault and ansible-lint in CI. A second run changes nothing.
 
 **Tech:** Ansible, Ansible Vault, Splunk Universal Forwarder, Elastic Agent, Fleet, GitHub Actions, Linux
 
-#### [Live Linux Malware Analysis & SIEM Telemetry Engineering](https://github.com/antonvikstrom/dfir-malware-analysis-lab)
+### [Live Linux Malware Analysis & SIEM Telemetry Engineering](https://github.com/antonvikstrom/dfir-malware-analysis-lab)
 Detonated a small Linux ELF stager in an isolated REMnux clean room, pulled out its C2 address with strace and Cutter, and wrote a YARA rule for it. Also fixed a pfSense syslog problem that was silently dropping logs before they reached Splunk.
 
 **Tech:** REMnux, Cutter, strace, YARA, tcpdump, pfSense, Splunk
 
-#### [Automated Adversary Emulation & SIEM Detections](https://github.com/antonvikstrom/automated-threat-detection-pipeline)
+### [Automated Adversary Emulation & SIEM Detections](https://github.com/antonvikstrom/automated-threat-detection-pipeline)
 Python scripts on Kali that simulate LFI and DNS exfiltration attacks, then check through Splunk's REST API that the detections fired. Includes AbuseIPDB enrichment and SPL rules with regex field extraction.
 
 **Tech:** Python, Splunk (SPL, REST API), Kali Linux, pfSense, Docker, AbuseIPDB API
